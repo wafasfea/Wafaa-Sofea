@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wafaa Sofea | Interests</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background-color: #E6F4FF;
+            font-family: Garamond, serif;
+            color: #4A3038;
+        }
+
+        nav {
+            background-color: #AD426B;
+            padding: 20px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            color: #FFD6E7;
+            text-decoration: underline;
+        }
+
+        .music {
+            background-color: #FBE8EF;
+            text-align: center;
+            padding: 18px;
+            border-bottom: 2px solid #E8B5CB;
+        }
+
+        .music audio {
+            width: 250px;
+            max-width: 90%;
+        }
+
+        .page-title {
+            text-align: center;
+            padding: 40px 15px 20px;
+        }
+
+        .page-title h1 {
+            color: #AD426B;
+            font-size: 45px;
+        }
+
+        .page-title p {
+            font-size: 19px;
+        }
+
+        .interest-container {
+            width: 85%;
+            margin: 30px auto;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .interest-card {
+            background-color: #FFF0F5;
+            border: 2px solid #E8B5CB;
+            border-radius: 12px;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .interest-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .interest-card h2 {
+            color: #AD426B;
+            font-size: 27px;
+        }
+
+        .interest-card p {
+            padding: 0 20px 20px;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        .quote {
+            background-color: #F8C8DC;
+            text-align: center;
+            padding: 35px;
+            margin: 40px auto;
+            width: 80%;
+            border-radius: 12px;
+            font-size: 22px;
+            font-style: italic;
+        }
+
+        footer {
+            background-color: #AD426B;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 700px) {
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .interest-container {
+                grid-template-columns: 1fr;
+                width: 90%;
+            }
+
+            .quote {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="family.html">FAMILY</a>
+        <a href="interests.html">INTERESTS</a>
+    </nav>
+
+    <!-- INTERESTS MUSIC PLAYER -->
+    <div class="music">
+        <p>A soundtrack to my favourite things</p>
+
+        <audio controls>
+            <source src="toomuchtoask.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <div class="page-title">
+        <h1>My Interests</h1>
+        <p>A collection of things I enjoy and love doing.</p>
+    </div>
+
+    <div class="interest-container">
+
+        <div class="interest-card">
+            <img src="hobby1.jpg" alt="My hobbies">
+
+            <h2>My Hobbies</h2>
+
+            <p>
+                In my free time, I enjoy activities
+                that help me relax, refresh my mind
+                and make my day more meaningful.
+            </p>
+        </div>
+
+        <div class="interest-card">
+            <img src="travel.jpg" alt="Travelling">
+
+            <h2>Travelling</h2>
+
+            <p>
+                I enjoy discovering new places,
+                experiencing different surroundings
+                and making memories along the way.
+            </p>
+        </div>
+
+        <div class="interest-card">
+            <img src="music.jpg" alt="Favourite music">
+
+            <h2>Music</h2>
+
+            <p>
+                Music is one of the things I enjoy.
+                It can make ordinary moments feel
+                more special and memorable.
+            </p>
+        </div>
+
+        <div class="interest-card">
+            <img src="food.jpg" alt="Favourite food">
+
+            <h2>Food</h2>
+
+            <p>
+                I love exploring different food
+                and trying new flavours. Good food
+                always makes a day better.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="quote">
+        "Enjoy the little things in life,
+        because one day you will look back
+        and realise they were the big things."
+    </div>
+
+    <footer>
+        <p>© 2026 Wafaa Sofea. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,273 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wafaa Sofea | Family</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background-color: #E2F0CB;
+            font-family: Garamond, serif;
+            color: #4A3038;
+        }
+
+        /* NAVIGATION BAR */
+        nav {
+            background-color: #AD426B;
+            padding: 20px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            color: #FFD6E7;
+            text-decoration: underline;
+        }
+
+        /* PAGE TITLE */
+        .page-title {
+            text-align: center;
+            padding: 40px 15px 10px;
+        }
+
+        .page-title h1 {
+            color: #AD426B;
+            font-size: 45px;
+        }
+
+        .page-title p {
+            font-size: 19px;
+        }
+
+        /* ONE STATIC PICTURE IN THE MIDDLE */
+        .slideshow {
+            width: 75%;
+            max-width: 650px;
+            height: 400px;
+            margin: 35px auto;
+            border: 7px solid white;
+            border-radius: 12px;
+            overflow: hidden;
+            background-color: #F8C8DC;
+        }
+
+        .slideshow img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* FAMILY CONTENT BOX */
+        .family-content {
+            background-color: #FFD6E7;
+            width: 90%;
+            margin: 35px auto;
+            padding: 25px;
+            border: 2px solid #E8B5CB;
+            border-radius: 12px;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 25px;
+
+            text-align: center;
+            font-size: 19px;
+            line-height: 1.8;
+        }
+
+        /* LEFT AND RIGHT PICTURES */
+        .family-content img {
+            width: 22%;
+            height: 230px;
+            object-fit: cover;
+            border: 5px solid white;
+            border-radius: 10px;
+        }
+
+        /* MIDDLE DESCRIPTION */
+        .family-text {
+            flex: 1;
+        }
+
+        .family-content h2 {
+            color: #AD426B;
+            font-size: 30px;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #AD426B;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 50px;
+        }
+
+        /* MOBILE DISPLAY */
+        @media (max-width: 700px) {
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+                font-size: 16px;
+            }
+
+            .slideshow {
+                width: 90%;
+                height: 280px;
+            }
+
+            .family-content {
+                width: 90%;
+                padding: 22px;
+                flex-direction: column;
+            }
+
+            .family-content img {
+                width: 80%;
+                height: 220px;
+            }
+
+            .family-content h2 {
+                font-size: 25px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="family.html">FAMILY</a>
+        <a href="interests.html">INTERESTS</a>
+	<a href="contact.html">CONTACT ME</a>
+    </nav>
+
+
+    <!-- PAGE TITLE -->
+    <div class="page-title">
+        <h1>My Family</h1>
+        <p>My greatest blessing and my biggest support system.</p>
+    </div>
+
+
+    <!-- ONE STATIC PICTURE IN THE MIDDLE -->
+    <div class="slideshow">
+        <img src="family1.jpg" alt="My family">
+    </div>
+
+
+    <!-- FIRST SECTION -->
+    <div class="family-content">
+
+        <img src="family2.jpg" alt="Family picture">
+
+        <div class="family-text">
+
+            <h2>My Greatest Blessing</h2>
+
+            <p>
+                Family is one of the most important
+                parts of my life. They are my source
+                of love, strength and motivation.
+            </p>
+
+            <p>
+                They have always been there to support
+                me through different situations and
+                encourage me to keep moving forward.
+            </p>
+
+        </div>
+
+        <img src="family3.jpg" alt="Family picture">
+
+    </div>
+
+
+    <!-- SECOND SECTION -->
+    <div class="family-content">
+
+        <img src="family4.jpg" alt="Family memories">
+
+        <div class="family-text">
+
+            <h2>Beautiful Memories</h2>
+
+            <p>
+                I treasure every moment spent with
+                my family, whether it is celebrating
+                special occasions, going on trips
+                or simply spending time together.
+            </p>
+
+            <p>
+                These little moments become memories
+                that I will always carry with me.
+            </p>
+
+        </div>
+
+        <img src="family5.jpg" alt="Family memories">
+
+    </div>
+
+
+    <!-- THIRD SECTION -->
+    <div class="family-content">
+
+        <img src="family6.jpg" alt="Family picture">
+
+        <div class="family-text">
+
+            <h2>My Appreciation</h2>
+
+            <p>
+                I am thankful for the love, sacrifices
+                and guidance that my family has given me.
+                No matter where life takes me, they
+                will always have a special place
+                in my heart.
+            </p>
+
+            <p>
+                "Family is where life begins and love never ends."
+            </p>
+
+        </div>
+
+        <img src="family7.jpg" alt="Family picture">
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Wafaa Sofea. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

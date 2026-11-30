@@ -1,0 +1,526 @@
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wafaa Sofea | Home</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background-color: #E2F0CB;
+            font-family: Garamond, serif;
+            color: #5C4033;
+        }
+
+        header {
+            background-image: url("headerr.jpg");
+            background-size: cover;
+            background-position: center;
+            height: 550px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        header h1 {
+            color: white;
+            font-size: 55px;
+            background-color: rgba(120, 40, 75, 0.55);
+            padding: 20px 35px;
+        }
+
+        nav {
+            background-color: #AD426B;
+            padding: 20px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            color: #FFD6E7;
+            text-decoration: underline;
+        }
+
+        .music {
+            background-color: #E2F0CB;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .music audio {
+            width: 2800px;
+            max-width: 90%;
+        }
+
+        .intro {
+            text-align: center;
+            padding: 45px 15px 10px;
+        }
+
+        .intro h2 {
+            color: #6E1423;
+            font-size: 38px;
+        }
+
+        .content-row {
+            width: 85%;
+            margin: 40px auto;
+            padding: 30px;
+            background-color: #F8C8DC;
+            border: 2px solid #808000;
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            border-radius: 12px;
+        }
+
+        .content-row.reverse {
+            flex-direction: row-reverse;
+        }
+
+        .content-row img {
+            width: 40%;
+            max-width: 350px;
+            height: 350px;
+            object-fit: cover;
+            border: 2px solid #808000;
+            border-radius: 12px;
+        }
+
+        .rotating-picture {
+            animation: gentleRotate 5s ease-in-out infinite alternate;
+        }
+
+        @keyframes gentleRotate {
+            from {
+                transform: rotate(-4deg);
+            }
+            to {
+                transform: rotate(4deg);
+            }
+        }
+
+        .description {
+            flex: 1;
+            text-align: left;
+            line-height: 1.8;
+            font-size: 19px;
+        }
+
+        .description h2 {
+            color: #6E1423;
+            font-size: 32px;
+        }
+
+        footer {
+            background-color: #AD426B;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                height: 300px;
+            }
+
+            header h1 {
+                font-size: 35px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+                font-size: 16px;
+            }
+
+            .content-row,
+            .content-row.reverse {
+                flex-direction: column;
+                width: 90%;
+                padding: 20px;
+            }
+
+            .content-row img {
+                width: 90%;
+                height: 280px;
+            }
+
+            .description {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+
+
+
+    <header>
+        
+    </header>
+
+
+
+
+
+    <div class="music">
+        <p>A little music while you explore my website</p>
+        <audio controls>
+            <source src="toomuchtoask.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+
+
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="family.html">FAMILY</a>
+        <a href="interests.html">INTERESTS</a>
+	<a href="contact.html">CONTACT ME</a>
+    </nav>
+
+
+
+    <div class="intro">
+        <h2>Welcome to My Little World</h2>
+        <p>Get to know me, virtually!</p>
+    </div>
+
+
+
+
+    <div class="content-row">
+
+        <img src="wafaa.jpg"
+             alt="My portrait"
+             class="rotating-picture">
+
+        <div class="description">
+            <h2>Hello, I'm Wafaa!</h2>
+
+            <p>
+My name is Nur Wafaa Sofea binti Mohamad Ibrahim. Welcome to my personal website!
+            </p>
+
+            <p>
+I created this website to share a little about my personal background, interests, family and the experiences that have shaped me.
+            </p>
+
+
+            <p>
+Every person has a story, and this is a little part of mine.
+            </p>
+        </div>
+
+    </div>
+
+
+
+    <div class="content-row reverse">
+
+        <img src="university.jpg" 
+	alt="My university life"
+	class="rotating-picture">
+	
+
+        <div class="description">
+            <h2>My University Life</h2>
+
+            <p>
+I am currently studying at Universiti Teknologi MARA (UiTM) Cawangan Sarawak, under the Faculty of Information Science.
+            </p>
+
+            <p>
+University life gives me the opportunity to learn new things,meet different people and gain valuable knowledge.
+            </p>
+
+            <p>
+It is also a place where I continue to discover my abilities and develop myself.
+            </p>
+        </div>
+
+    </div>
+
+
+
+    <div class="content-row">
+
+        <img src="mpp.jpg" 
+	alt="My MPP experience"
+	class="rotating-picture">
+
+        <div class="description">
+            <h2>My Involvement in University</h2>
+
+            <p>
+Besides focusing on my studies, I also take part in university activities and student leadership.
+            </p>
+
+            <p>
+                Being involved in the student representative council, Majlis Perwakilan Pelajar (MPP) allows me to understand student needs, work with others and contribute to campus life.
+            </p>
+
+            <p>
+                These experiences help me improve my communication, teamwork and leadership skills.
+            </p>
+        </div>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <style>
+        body {
+            margin: 0;
+            background-color: #E2F0CB;
+            font-family: Garamond, serif;
+            color: #5C4033;
+		font-size: 20px;
+
+        }
+
+        .experience-box {
+            background-color: #f4c6d8;
+            border: 2px solid olive;
+            border-radius: 15px;
+            padding: 30px;
+            margin: 40px auto;
+            width: 85%;
+            text-align: center;
+        }
+
+        .experience-box h2 {
+            color: #8f3f60;
+            margin-top: 25px;
+        }
+
+        .experience-box p {
+            color: #444;
+            line-height: 1.7;
+        }
+
+        /* Slideshow layout */
+        .slideshow {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            width: 100%;
+            margin: auto;
+        }
+
+        /* Previous and Next pictures */
+        .side-picture {
+            width: 300px;
+            height: 150px;
+            border: 2px solid olive;
+            border-radius: 10px;
+            overflow: hidden;
+            cursor: pointer;
+            opacity: 0.85;
+            flex-shrink: 0;
+        }
+
+        .side-picture img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Main picture */
+        .main-picture {
+            width: 500px;
+            height: 350px;
+            border: 2px solid olive;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .main-picture img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Buttons */
+        .controls {
+            margin-top: 20px;
+  
+        }
+
+       
+
+        /* Responsive design */
+        @media (max-width: 750px) {
+            .slideshow {
+                gap: 8px;
+            }
+
+            .side-picture {
+                width: 1000px;
+                height: 95px;
+            }
+
+            .main-picture {
+                width: 40%;
+                height: 300px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="experience-box">
+
+        <div class="slideshow">
+
+            <!-- Previous Picture -->
+            <div class="side-picture" onclick="changePicture(-1)">
+                <img id="previousPicture"
+                     src="memories5.jpg"
+                     alt="Previous picture">
+            </div>
+
+            <!-- Main Picture -->
+            <div class="main-picture">
+                <img id="mainPicture"
+                     src="memories1.jpg"
+                     alt="Current memory">
+            </div>
+
+            <!-- Next Picture -->
+            <div class="side-picture" onclick="changePicture(1)">
+                <img id="nextPicture"
+                     src="memories2.jpg"
+                     alt="Next picture">
+            </div>
+
+        </div>
+
+      
+        
+
+        <h2>Every Experience Matters</h2>
+
+        <p>
+I believe that every experience has something to teach us. The good moments give us happiness, while challenges help us grow.
+        </p>
+
+        <p>
+I look forward to creating more memories, learning new things and becoming a better version of myself.
+        </p>
+
+    </div>
+
+    <script>
+
+        let currentPicture = 0;
+
+        const pictures = [
+            "memories1.jpg",
+            "memories2.jpg",
+            "memories3.jpg",
+            "memories4.jpg",
+            "memories5.jpg"
+        ];
+
+        // Update all three pictures
+        function updatePictures() {
+
+            let previous =
+                (currentPicture - 1 + pictures.length)
+                % pictures.length;
+
+            let next =
+                (currentPicture + 1) % pictures.length;
+
+            document.getElementById("mainPicture").src =
+                pictures[currentPicture];
+
+            document.getElementById("previousPicture").src =
+                pictures[previous];
+
+            document.getElementById("nextPicture").src =
+                pictures[next];
+
+            document.getElementById("pictureNumber").innerHTML =
+                "Picture " + (currentPicture + 1) +
+                " of " + pictures.length;
+        }
+
+        // Change picture automatically
+        function changePicture(direction) {
+
+            currentPicture =
+                (currentPicture + direction + pictures.length)
+                % pictures.length;
+
+            updatePictures();
+        }
+
+        // Automatic slideshow every 1 seconds
+        setInterval(function() {
+
+            changePicture(1);
+
+        }, 3000);
+
+        // Show first picture when webpage opens
+        updatePictures();
+
+    </script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+</div>
+
+    <footer>
+        <p>© 2026 Wafaa Sofea. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

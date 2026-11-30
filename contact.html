@@ -1,0 +1,276 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Me</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #E2F0CB;
+            font-family: "Times New Roman", serif;
+            color: #333333;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: #AD416F;
+            padding: 18px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 22px;
+            margin: 0 18px;
+        }
+
+        nav a:hover {
+            color: #FAD5E5;
+        }
+
+        /* Main Heading */
+        .heading {
+            text-align: center;
+            padding: 45px 20px 25px;
+        }
+
+        .heading h1 {
+            color: #AD416F;
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .heading p {
+            font-size: 21px;
+            line-height: 1.7;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background-color: #FBD5E5;
+            border: 2px solid #E9A9C5;
+            border-radius: 15px;
+            margin: 25px 5%;
+            padding: 45px;
+            text-align: center;
+        }
+
+        .contact-section h2 {
+            color: #AD416F;
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .contact-section .description {
+            font-size: 19px;
+            line-height: 1.6;
+            margin-bottom: 35px;
+        }
+
+        /* Contact Cards */
+        .contact-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .contact-card {
+            background-color: #FFF7FA;
+            border: 5px solid white;
+            border-radius: 12px;
+            padding: 30px 20px;
+            transition: 0.3s;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 8px 15px rgba(173, 65, 111, 0.2);
+        }
+
+        .contact-icon {
+            font-size: 42px;
+            margin-bottom: 12px;
+        }
+
+        .contact-card h3 {
+            color: #AD416F;
+            font-size: 26px;
+            margin: 10px 0;
+        }
+
+        .contact-card p {
+            font-size: 19px;
+            margin: 10px 0;
+        }
+
+        .contact-card a {
+            color: #AD416F;
+            font-size: 19px;
+            text-decoration: underline;
+        }
+
+        .contact-card a:hover {
+            color: #D66B98;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #AD416F;
+            font-size: 17px;
+        }
+
+        /* Responsive Design */
+        @media screen and (max-width: 700px) {
+
+            nav a {
+                display: inline-block;
+                font-size: 16px;
+                margin: 7px;
+            }
+
+            .contact-section {
+                margin: 20px 3%;
+                padding: 25px 15px;
+            }
+
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+
+            .heading h1 {
+                font-size: 32px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="family.html">FAMILY</a>
+        <a href="interests.html">INTERESTS</a>
+        <a href="contact.html">CONTACT ME</a>
+    </nav>
+
+
+    <!-- Page Heading -->
+    <div class="heading">
+        <h1>Get In Touch With Me</h1>
+
+        <p>
+            Feel free to contact me through any of the platforms below.
+            I would love to connect with you!
+        </p>
+    </div>
+
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+
+        <h2>Let's Connect!</h2>
+
+        <p class="description">
+            Thank you for visiting my personal website.
+            You can reach me through these platforms.
+        </p>
+
+
+        <!-- Contact Cards -->
+        <div class="contact-container">
+
+
+            <!-- Email -->
+            <div class="contact-card">
+
+                <div class="contact-icon">✉️</div>
+
+                <h3>Email</h3>
+
+                <p>Feel free to send me an email.</p>
+
+                <a href="mailto:wafasfea@gmail.com">
+                    wafasfea@gmail.com
+                </a>
+
+            </div>
+
+
+            <!-- Instagram -->
+            <div class="contact-card">
+
+                <div class="contact-icon">📷</div>
+
+                <h3>Instagram</h3>
+
+                <p>Follow me on Instagram!</p>
+
+                <a href="https://www.instagram.com/nrwafea/"
+                   target="_blank">
+                    @nrwafea
+                </a>
+
+            </div>
+
+
+            <!-- Phone Number -->
+            <div class="contact-card">
+
+                <div class="contact-icon">📞</div>
+
+                <h3>Phone Number</h3>
+
+                <p>You can reach me through my phone.</p>
+
+                <a href="tel:014 289 6330">
+                    014 289 6330
+                </a>
+
+            </div>
+
+
+            <!-- LinkedIn -->
+            <div class="contact-card">
+
+                <div class="contact-icon">💼</div>
+
+                <h3>LinkedIn</h3>
+
+                <p>Let's connect professionally!</p>
+
+                <a href="https://www.linkedin.com/"
+                   target="_blank">
+                    My LinkedIn Profile
+                </a>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 My Personal Website | All Rights Reserved</p>
+    </footer>
+
+
+</body>
+</html>
